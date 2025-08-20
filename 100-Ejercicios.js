@@ -650,50 +650,283 @@ let usuario = {
 
 // 68. Usa destructuring con arrays.
 
-const frutas = ['manzana', 'uvas', 'pera', 'mango'];
+// const frutas = ['manzana', 'uvas', 'pera', 'mango'];
 
-const [primera, ...resto] = frutas;
+// const [primera, ...resto] = frutas;
 
-console.log(primera);
-console.log(resto);
+// console.log(primera);
+// console.log(resto);
 
 
 // 69. Crea un método dentro de un objeto y ejecútalo.
 
+// let persona = {
+//     nombre: 'karla', 
+//     edad: 32,
+//     saludo: function(){
+//         console.log(`Hola, soy ${this.nombre} y tengo ${this.edad} años.`);
+//     }
+// };
+
+// persona.saludo();
 
 // 70. Usa un método de objeto para modificar una de sus propiedades.
 
+// let persona = {
+//     nombre: 'karla', 
+//     edad: 32,
+//     modificar: function(NuevaEdad){
+//         this.edad = NuevaEdad;
+//     }
+// };
+
+// console.log(persona); //{nombre: 'karla', edad: 32, modificar: ƒ}
+// persona.modificar(35);
+// console.log(persona); //{nombre: 'karla', edad: 35, modificar: ƒ}
 
 
 // Arrays (71–100)
 // 71. Crea un array con 5 números.
+
+// let numeros = [2,6,12,4,7];
+
 // 72. Accede al primer y último elemento.
+
+// let acceder = [numeros[0], numeros[numeros.length - 1]];
+
+// console.log(acceder);
+
 // 73. Usa push para agregar un elemento.
+
+// numeros.push(100);
+
+// console.log(numeros);
+
 // 74. Usa pop para quitar el último elemento.
+
+// numeros.pop();
+
+// console.log(numeros);
+
 // 75. Usa shift para quitar el primero.
+
+// numeros.shift();
+
+// console.log(numeros);
+
 // 76. Usa unshift para agregar al inicio.
+
+// numeros.unshift(100);
+
+// console.log(numeros);
+
 // 77. Usa map para multiplicar todos por 3.
+
+// let numeros = [2,6,12,4,7];
+
+// let multiplicar = numeros.map(numero => numero * 3);
+
+// console.log(multiplicar);
+
 // 78. Usa filter para obtener los mayores que 10.
+
+// let numeros = [2,6,12,4,24];
+
+// let mayorAdiez = numeros.filter(numero => numero > 10);
+
+// console.log(mayorAdiez);
+
 // 79. Usa find para encontrar el número 5.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let encontrarCinco = numeros.find(numero => numero === 5);
+
+// console.log(encontrarCinco);
+
 // 80. Usa some para saber si hay números negativos.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let encontrarNegativos = numeros.some(numero => numero < 0);
+
+// console.log(encontrarNegativos); // false
+
 // 81. Usa every para saber si todos son positivos.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let numerosPositivos = numeros.every(numero => numero > 0);
+
+// console.log(numerosPositivos); // true
+
 // 82. Usa reduce para sumar todos los números.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let sumarTodo = numeros.reduce((acc, num) => {
+//     return acc + num;
+// }, 0);
+
+// console.log(sumarTodo);
+
 // 83. Usa reduce para obtener el mayor número.
-// 84. Ordena un array de menor a mayor.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let mayornumero = numeros.reduce((acc, num) =>{
+//     return num > acc ? num : acc;
+// }, -Infinity);
+
+
+// let mayornumero = numeros.reduce((acc, num) =>{
+//     return Math.max(acc, num);
+// }, -Infinity);
+
+// console.log(mayornumero);
+
+// 84. Ordena un array de menor a mayor. sort() tambien sirve para ordenar alfabético
+
+// let numeros = [2,6,12,5,24,5];
+
+// let ordenarMenorAMenor = numeros.sort((a, b) => a - b);
+
+// console.log(ordenarMenorAMenor);
+
 // 85. Invierte un array.
+
+// let numeros = [2,6,12,5,24,5];
+
+// let invertir = numeros.reverse();
+
+// console.log(invertir);
+
 // 86. Combina dos arrays con spread operator.
+
+// let arr1 = [2,6,12,5,24,5];
+// let arr2 = ['hola', true, 23];
+
+// let combinar = [...arr1, ...arr2];
+
+// console.log(combinar);
+
 // 87. Elimina elementos repetidos usando filter y indexOf.
+
+// let numeros = [2,6,12,5,24,5];
+
+// //filter
+// let eliminarConFilter = numeros.filter(num => num !== 5);
+
+// console.log(eliminarConFilter);
+
 // 88. Convierte un array de strings en un solo string con join.
+
+// let arrStrings = ['hola,', 'como', 'estas?'];
+
+
+// console.log(arrStrings.join(' '));
+
 // 89. Divide un string en un array con split.
-// 90. Usa slice para obtener una parte de un array.
-// 91. Usa splice para eliminar elementos de un array.
+
+// let palabra = 'concepción';
+
+// console.log(palabra.split(''));
+
+// 90. Usa slice para obtener una parte de un array. devuelve nNuevo array con la porción
+
+// let datos = ['hola', true, 23, false, 'carlos', 45];
+
+// console.log(datos.slice(1, 5)); // [true, 23, false, 'carlos']
+
+// 91. Usa splice para eliminar elementos de un array. Modifica el arreglo original.
+
+// let datos = ['hola', true, 23, false, 'carlos', 45];
+
+// console.log(datos.splice(1, 4)); // [true, 23, false, 'carlos'] 
+// console.log(datos); // ['hola', 45]  arreglo modificado 
+
 // 92. Usa splice para reemplazar elementos en un array.
+
+// let datos = ['hola', 23, false, 'carlos', 45];
+
+// console.log(datos.splice(1, 1, 1000));
+// console.log(datos); //[1000, 23, false, 'carlos', 45] arreglo modificado 
+
 // 93. Crea una copia de un array usando spread operator.
+
+// let datos = ['hola', 23, false, 'carlos', 45];
+
+// let copiaArr = [...datos];
+
+// console.log(copiaArr);
+
 // 94. Encuentra el índice de un elemento.
+
+// let datos = ['hola', 23, false, 'carlos', 45];
+
+// console.log(datos.length);
+
 // 95. Reemplaza un elemento según su índice.
+
+// let datos = ['hola', 23, false, 'carlos', 45];
+
+// datos[1] = 1000;
+
+// console.log(datos); //['hola', 1000, false, 'carlos', 45];
+
 // 96. Crea un array de arrays y accede a un elemento interno.
+
+// let datos = [[1,3,4], ['hola', true, 23]];
+
+// console.log(datos[1][0]);//hola
+
 // 97. Usa flat para aplanar un array.
+
+// let datos = [[1,3,4], ['hola', true, 23]];
+// let datos1 = [[1,3,4], ['hola', true, [4,1,3]]];
+// let datos2 = [[1,3,4], ['hola', true, [4,1,3,['hola',[true,[1,2,3]]]]]];
+
+// console.log(datos.flat());//[1, 3, 4, 'hola', true, 23]
+// console.log(datos1.flat(2));//[1, 3, 4, 'hola', true, 4, 1, 3]
+// console.log(datos2.flat(Infinity));//[1, 3, 4, 'hola', true, 4, 1, 3, 'hola', true, 1, 2, 3]
+
 // 98. Usa map y filter combinados.
+
+// const  usuarios = [
+//     {nombre: 'carlos', edad: 37},
+//     {nombre: 'karla', edad: 32},
+//     {nombre: 'luis', edad: 23},
+//     {nombre: 'amanda', edad: 3}
+// ];
+
+// const mayoresDeEdad = usuarios.filter(usuario => usuario.edad >= 18).map(usuario => usuario.nombre);
+
+// console.log(mayoresDeEdad);
+
 // 99. Usa reduce para contar elementos que cumplan una condición.
-// 100. Usa todos los métodos aprendidos para transformar un array de objetos en un
-// array de nombres de mayores de edad ordenados alfabéticamente.
+
+// const  usuarios = [
+//     {nombre: 'carlos', edad: 37},
+//     {nombre: 'karla', edad: 32},
+//     {nombre: 'luis', edad: 23},
+//     {nombre: 'amanda', edad: 3}
+// ];
+
+// const mayoresDeEdad = usuarios.reduce((acc, usuario) => {
+//     return usuario.edad >= 18 ? acc + 1 : acc;
+// }, 0);
+
+// console.log(mayoresDeEdad); //3
+
+// 100. Usa todos los métodos aprendidos para transformar un array de objetos en un array de nombres de mayores de edad ordenados alfabéticamente.
+
+const usuarios = [
+  {nombre: 'luis', edad: 23},
+  {nombre: 'karla', edad: 32},
+  {nombre: 'carlos', edad: 37},
+  {nombre: 'amanda', edad: 3}
+];
+
+const oredenarNombresMayores = usuarios.filter(usuario => usuario.edad >= 18).map(usuario => usuario.nombre).sort();
+
+console.log(oredenarNombresMayores);
